@@ -16,12 +16,12 @@
       ],
       "sidebar": []
     },
-    "MODULO": {
-      "id": "MODULO",
-      "code": "general",
-      "title": "Modulo General",
-      "fullTitle": "Modulo General - Fundamentos",
-      "siteTitle": "Modulo</br>General",
+    "S01": {
+      "id": "S01",
+      "code": "S01",
+      "title": "1. Preproducción",
+      "fullTitle": "S01. Preproducción y diseño de un videojuego arcade",
+      "siteTitle": "S01</br><i>Preproducción y diseño</br>de un videojuego arcade</i>",
       "icon": "📘",
       "navbar": [
         {
@@ -32,7 +32,7 @@
           "text": "📚 Unidades",
           "items": [
             {
-              "text": "General",
+              "text": "S01 - Preproducción",
               "link": "/index"
             }
           ]
@@ -46,102 +46,38 @@
           "items": [
             {
               "text": "Introducción",
-              "link": "/contenidos/1-introduccion"
+              "link": "/contenidos/01-introduccion"
             },
             {
-              "text": "Instalación y Arranque",
-              "link": "/contenidos/2-instalacion"
-            },
-            {
-              "text": "Estructura del Proyecto",
-              "link": "/contenidos/3-estructura"
+              "text": "La idea",
+              "link": "/contenidos/02-idea"
             }
           ]
         },
         {
-          "text": "🛠️ Configura tu curso",
+          "text": "🛠️ Game Design Document",
           "folder": "contenidos",
           "collapsed": false,
           "items": [
             {
-              "text": "Curso único",
-              "link": "/contenidos/4-curso-unico"
+              "text": "GDD",
+              "link": "/contenidos/03-gdd"
             },
             {
-              "text": "Curso modular",
-              "link": "/contenidos/5-curso-modular"
+              "text": "Mecánicas",
+              "link": "/contenidos/04-mecanicas"
             },
             {
-              "text": "Configuración e Identidad",
-              "link": "/contenidos/6-configuracion"
-            }
-          ]
-        },
-        {
-          "text": "✍️ Crea contenidos",
-          "folder": "contenidos",
-          "collapsed": false,
-          "items": [
-            {
-              "text": "Crear Contenidos",
-              "link": "/contenidos/7-crear-contenidos"
+              "text": "Reglas",
+              "link": "/contenidos/05-reglas"
             },
             {
-              "text": "Catálogo de Componentes",
-              "link": "/contenidos/8-componentes"
+              "text": "Progresión y dificultad",
+              "link": "/contenidos/06-progresion"
             },
             {
-              "text": "Ecuaciones",
-              "link": "/contenidos/16-ecuaciones"
-            }
-          ]
-        },
-        {
-          "text": "🎞️ Diapositivas e Imágenes",
-          "folder": "contenidos",
-          "collapsed": true,
-          "items": [
-            {
-              "text": "Crear Diapositivas",
-              "link": "/contenidos/9-diapositivas"
-            },
-            {
-              "text": "Catálogo de Patrones",
-              "link": "/contenidos/10-diapositivas-demo"
-            },
-            {
-              "text": "Diapositivas libres",
-              "link": "/contenidos/15-diapositivas-libres"
-            },
-            {
-              "text": "Imágenes para Contenido",
-              "link": "/contenidos/11-imagenes"
-            }
-          ]
-        },
-        {
-          "text": "🌐 Publicación",
-          "folder": "contenidos",
-          "collapsed": true,
-          "items": [
-            {
-              "text": "Despliegue",
-              "link": "/contenidos/12-despliegue"
-            },
-            {
-              "text": "Privacidad y Acceso",
-              "link": "/contenidos/14-privacidad-acceso"
-            }
-          ]
-        },
-        {
-          "text": "📖Ejemplos",
-          "folder": "contenidos",
-          "collapsed": true,
-          "items": [
-            {
-              "text": "Guia del curso",
-              "link": "/contenidos/13-ejemplo-guia"
+              "text": "Game flow",
+              "link": "/contenidos/07-gameflow"
             }
           ]
         },
@@ -170,6 +106,17 @@
                   "link": "/ejercicios/enunciado"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "text": "❓ Preguntas",
+          "folder": "contenidos",
+          "collapsed": true,
+          "items": [
+            {
+              "text": "Preguntas frecuentes",
+              "link": "/contenidos/12-faq"
             }
           ]
         }

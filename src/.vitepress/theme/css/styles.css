@@ -61,7 +61,7 @@
 }
 
 .vp-doc h1 {
-  font-size: 2.5rem;
+  font-size: 1.6rem;
   background: linear-gradient(120deg, var(--vp-c-brand), var(--vp-c-brand-2));
   -webkit-background-clip: text;
   background-clip: text;
