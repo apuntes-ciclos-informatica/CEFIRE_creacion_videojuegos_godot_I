@@ -1,6 +1,6 @@
 # PREPRODUCCIÓN Y DISEÑO DE UN VIDEOJUEGO ARCADE
 
-## 12. FAQ: preguntas frecuentes
+## 12. FAQ: preguntas frecuentes  {.animate-title}
 
 ### Sobre el diseño del videojuego
 

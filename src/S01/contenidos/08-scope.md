@@ -1,6 +1,6 @@
 # PREPRODUCCIÓN Y DISEÑO DE UN VIDEOJUEGO ARCADE
 
-## 8. El alcance del proyecto
+## 8. El alcance del proyecto  {.animate-title}
 
 ### 8.1 Qué vamos a construir
 
