@@ -14,6 +14,21 @@
 
 :::
 
+## Objetivos de aprendizaje
+
+Al finalizar la sesión, el alumnado será capaz de:
+
+1. Comprender las características de los videojuegos arcade y del género shoot 'em up.
+2. Definir la idea principal de un videojuego, identificando su temática, protagonista, escenario y objetivo.
+3. Elaborar un Game Design Document (GDD) que describa las características fundamentales del videojuego.
+4. Identificar y diferenciar las mecánicas principales, secundarias y de progresión.
+5. Diseñar diferentes tipos de enemigos, definiendo sus comportamientos, resistencia y patrones de movimiento.
+6. Establecer reglas claras que determinen las interacciones y el funcionamiento del videojuego.
+7. Diseñar el flujo de juego (Game Flow), identificando sus principales estados y transiciones.
+8. Comprender el concepto de MVP y establecer el alcance del proyecto mediante la priorización de funcionalidades.
+9. Proponer una estructura inicial de organización del proyecto, identificando sus principales escenas, scripts y recursos.
+10. Documentar el diseño de un videojuego de forma clara, estructurada y viable para su posterior desarrollo.
+
 ## Glosario básico
 
 | Término |	Significado |
