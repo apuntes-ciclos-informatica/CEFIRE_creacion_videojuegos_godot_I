@@ -206,7 +206,7 @@ const visible: Record<string, boolean> = {
 const logosDeclarados = {
   autor:  { src: `${basePath}img/logo-autor.png`,  height: LOGOS.heights.autor  },
   gva:    { src: `${basePath}img/logo-gva.png`,    height: LOGOS.heights.gva    },
-  centro: { src: `${basePath}img/logo-centro.png`, height: LOGOS.heights.centro },
+  centro: { src: `${basePath}img/CFR-Logo-blau.svg`, height: LOGOS.heights.centro },
   footer: { src: `${basePath}img/logo-autor.png`,  height: LOGOS.heights.footer },
 }
 const logoBranding = {
