@@ -78,34 +78,29 @@
             {
               "text": "Game flow",
               "link": "/contenidos/07-gameflow"
+            },
+            {
+              "text": "Alcance",
+              "link": "/contenidos/08-scope"
             }
           ]
         },
         {
-          "text": "🗂️ Ejercicios",
-          "folder": "ejercicios",
+          "text": "🗂️ Actividades",
+          "folder": "actividades",
           "collapsed": true,
           "items": [
             {
-              "text": "Introducción",
-              "link": "/ejercicios/"
+              "text": "Enunciado",
+              "link": "/actividades/enunciado"
             },
             {
-              "text": "Imágenes en Ejercicios",
-              "link": "/ejercicios/imagenes-ejercicios"
+              "text": "Criterios de evaluación",
+              "link": "/actividades/criterios"
             },
             {
-              "text": "Ejemplos",
-              "items": [
-                {
-                  "text": "Historia gamificada (parallax)",
-                  "link": "/ejercicios/ejercicio"
-                },
-                {
-                  "text": "Enunciado directo (Markdown)",
-                  "link": "/ejercicios/enunciado"
-                }
-              ]
+              "text": "Entregable",
+              "link": "/actividades/entregable"
             }
           ]
         },

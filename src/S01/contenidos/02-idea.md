@@ -1,6 +1,6 @@
 # PREPRODUCCIÓN Y DISEÑO DE UN VIDEOJUEGO ARCADE
 
-## 2. La idea 
+## 2. La idea {.animate-title}
 
 El primer paso de la preproducción consiste en definir la idea general.
 
